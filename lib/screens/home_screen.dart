@@ -3,6 +3,7 @@ import 'login_screen.dart';
 import '../model/Database.dart';
 import '../model/ServiceOrder.dart';
 import 'cadastro_order_modal.dart';
+import 'clients_screen.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
@@ -42,7 +43,18 @@ class _HomeScreenState extends State<HomeScreen> {
                 (route) => false,
               );
             },
-          ), 
+          ),
+
+          IconButton(
+            icon: const Icon(Icons.account_circle),
+            onPressed:() => {
+               Navigator.pushAndRemoveUntil(
+                context,
+                MaterialPageRoute(
+                    builder: (context) => const ClientScreen()),
+                (route) => false,
+              )
+            }) 
         ],
       ), 
       body: Padding(

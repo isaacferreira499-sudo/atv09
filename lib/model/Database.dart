@@ -1,4 +1,5 @@
 import '../model/ServiceOrder.dart';
+import '../model/ClientOrder.dart';
 
 class Database {
   static final Database _instance = Database._internal();
@@ -28,11 +29,42 @@ class Database {
     ),
   ];
 
+  final List<Client> clientOrdersMock = [
+    Client(
+      id: '123',
+      cliente: 'Guilherme Augusto dos Santos Silva',
+      telefone: '(12)99701-4471',
+      email: 'augustoguilhermesantos222@gmail.com',
+    ),
+    Client(
+      id: '1234',
+      cliente: 'Enzo Natalle de Andrade',
+      telefone: '(12)99676-2573',
+      email: 'ennatalle012@gmail.com',
+    ),
+    Client(
+      id: '12345',
+      cliente: 'Davi Alves Paroli',
+      telefone: '(12)99724-8441',
+      email: 'daviparoli2010@gmail.com',
+    ),
+  ];
+
+
+
   List<ServiceOrder> getOrders() {
     return serviceOrdersMock;
   }
 
   void addOrder(ServiceOrder order) {
     serviceOrdersMock.add(order);
+  }
+
+  List<Client> getClients() {
+    return clientOrdersMock;
+  }
+
+  void addClient(Client order) {
+    clientOrdersMock.add(order);
   }
 }
