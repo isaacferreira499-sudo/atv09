@@ -39,24 +39,52 @@ class _HomeScreenState extends State<HomeScreen> {
               Navigator.pushAndRemoveUntil(
                 context,
                 MaterialPageRoute(
-                    builder: (context) => const LoginScreen()),
+                    builder: (context) => const HomeScreen()),
                 (route) => false,
               );
             },
           ),
 
-          IconButton(
-            icon: const Icon(Icons.account_circle),
-            onPressed:() => {
-               Navigator.pushAndRemoveUntil(
-                context,
-                MaterialPageRoute(
-                    builder: (context) => const ClientScreen()),
-                (route) => false,
-              )
-            }) 
         ],
-      ), 
+      ),
+      drawer: Drawer(
+      child: ListView(
+        padding: EdgeInsets.zero,
+        children: [
+          const DrawerHeader(
+            decoration: BoxDecoration(
+              color: Color(0xFF1E3A8A),
+            ),
+            child: Text(
+              'Menu',
+              style: TextStyle(
+                color: Colors.white,
+                fontSize: 24,
+              ),
+            ),
+          ),
+          ListTile(
+            leading: const Icon(Icons.home),
+            title: const Text('Home'),
+            onTap: () {
+              Navigator.pop(context);
+            },
+          ),
+          ListTile(
+            leading: const Icon(Icons.account_circle),
+            title: const Text('Clientes'),
+            onTap: () {
+             
+              Navigator.pop(context); 
+              Navigator.push(
+                context,
+                MaterialPageRoute(builder: (context) => const ClientScreen()),
+              );
+            },
+          ),
+        ],
+      ),
+    ), 
       body: Padding(
         padding: const EdgeInsets.all(16.0),
         child: Column(

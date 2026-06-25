@@ -31,22 +31,22 @@ class Database {
 
   final List<Client> clientOrdersMock = [
     Client(
-      id: '123',
-      cliente: 'Guilherme Augusto dos Santos Silva',
-      telefone: '(12)99701-4471',
-      email: 'augustoguilhermesantos222@gmail.com',
+      id: '1',
+      cliente: 'KGe',
+      telefone: '(12)12345-6789',
+      email: 'kge@gmail.com',
     ),
     Client(
-      id: '1234',
-      cliente: 'Enzo Natalle de Andrade',
-      telefone: '(12)99676-2573',
-      email: 'ennatalle012@gmail.com',
+      id: '2',
+      cliente: 'Flávio',
+      telefone: '(12)24681-1214',
+      email: 'flavio@gmail.com',
     ),
     Client(
-      id: '12345',
-      cliente: 'Davi Alves Paroli',
-      telefone: '(12)99724-8441',
-      email: 'daviparoli2010@gmail.com',
+      id: '3',
+      cliente: 'Lúcio',
+      telefone: '(12)98765-4321',
+      email: 'lucio@gmail.com',
     ),
   ];
 

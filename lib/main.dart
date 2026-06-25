@@ -16,17 +16,17 @@ class TechServiceApp extends StatelessWidget {
       theme: ThemeData(
         primarySwatch: Colors.blueGrey,
         colorScheme: ColorScheme.fromSeed(
-          seedColor: const Color(0xFF1E3A8A), // Azul escuro corporativo
+          seedColor: const Color(0xFF1E3A8A), 
           primary: const Color(0xFF1E3A8A),
-        ), // ColorScheme.fromSeed
+        ), 
         useMaterial3: true,
         inputDecorationTheme: const InputDecorationTheme(
           border: OutlineInputBorder(),
           filled: true,
           fillColor: Color(0xFFF8FAFC),
-        ), // InputDecorationTheme
-      ), // ThemeData
+        ), 
+      ), 
       home: const LoginScreen(),
-    ); // MaterialApp
+    ); 
   }
 }  
